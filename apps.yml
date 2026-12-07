@@ -1,11 +1,11 @@
 apps:
   - name: instagram
     display_name: Instagram
-    version: "452.1.0.53.64"
+    version: "456.0.0.53.78"
     patches_repo: crimera/piko
     mirror_repo: GustavMends/apkmirror
-    mirror_tag: instagram-452.1.0.53.64
-    mirror_asset: instagram-452.1.0.53.64.apkm
+    mirror_tag: instagram-456.0.0.53.78
+    mirror_asset: instagram-456.0.0.53.78.apkm
 
   - name: reddit
     display_name: Reddit
